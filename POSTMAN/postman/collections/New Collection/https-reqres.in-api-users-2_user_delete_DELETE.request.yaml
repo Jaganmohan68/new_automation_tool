@@ -1,0 +1,8 @@
+$kind: http-request
+name: https://reqres.in/api/users/2_user_delete_DELETE
+description: ""
+url: https://reqres.in/api/users/2
+method: DELETE
+headers:
+  x-api-key: free_user_3H4fGPDMUFVpNgq4BnZaa5bCZYT
+order: 4293568275130927

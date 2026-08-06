@@ -1,0 +1,9 @@
+$kind: http-request
+name: https://reqres.in/api/users_GET
+description: ""
+url: https://reqres.in/api/users
+method: GET
+headers:
+  x-api-key: free_user_3H4fGPDMUFVpNgq4BnZaa5bCZYT
+examples: .resources/https-reqres.in-api-users_GET.resources/examples
+order: 4458543183297296

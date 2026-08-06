@@ -1,0 +1,17 @@
+$kind: http-request
+name: https://reqres.in/api/users/2_modify _user_PUT
+description: ""
+url: https://reqres.in/api/users/2
+method: PUT
+headers:
+  x-api-key: free_user_3H4fGPDMUFVpNgq4BnZaa5bCZYT
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\":\"jaganmohan\",\r
+
+    \    \"job\":\"developer\"\r
+
+    }"
+order: 3267965089598669

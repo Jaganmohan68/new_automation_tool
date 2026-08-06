@@ -1,0 +1,15 @@
+$kind: http-request
+name: https://reqres.in/api/users/2_user_PATCH
+description: ""
+url: https://reqres.in/api/users/2
+method: PATCH
+headers:
+  x-api-key: free_user_3H4fGPDMUFVpNgq4BnZaa5bCZYT
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\":\"jaganmohanmatsa\"\r
+
+    }"
+order: 3659827997849985

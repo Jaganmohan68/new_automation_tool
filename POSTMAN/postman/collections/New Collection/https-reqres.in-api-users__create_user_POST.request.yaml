@@ -1,0 +1,17 @@
+$kind: http-request
+name: https://reqres.in/api/users__create_user_POST
+description: ""
+url: https://reqres.in/api/users
+method: POST
+headers:
+  x-api-key: free_user_3H4fGPDMUFVpNgq4BnZaa5bCZYT
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\":\"jagan\",\r
+
+    \    \"role\":\"developer\"\r
+
+    }"
+order: 3609405802745351
