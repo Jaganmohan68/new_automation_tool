@@ -44,20 +44,20 @@ def run_fake_ecommerce():
             print(n.text, "-", p.text)
 
 
-    # ---------- ADD SPECIFIC PRODUCT TO CART ----------
+    # ADD SPECIFIC PRODUCT TO CART 
     def add_to_cart(product_id_suffix):
         # e.g. "sauce-labs-backpack"
         driver.find_element(By.ID, f"add-to-cart-{product_id_suffix}").click()
         time.sleep(4)
 
 
-    # ---------- REMOVE SPECIFIC PRODUCT FROM CART ----------
+    # REMOVE SPECIFIC PRODUCT FROM CART ---
     def remove_from_cart(product_id_suffix):
         driver.find_element(By.ID, f"remove-{product_id_suffix}").click()
         time.sleep(4)
 
 
-    # ---------- ADD ALL PRODUCTS TO CART (generic, no hardcoded ids) ----------
+    # ADD ALL PRODUCTS TO CART (generic, no hardcoded ids) ---
     def add_all_products_to_cart():
         buttons = driver.find_elements(By.XPATH, "//button[text()='Add to cart']")
         for btn in buttons:
@@ -65,7 +65,7 @@ def run_fake_ecommerce():
             time.sleep(4)
 
 
-    # ---------- CHECK CART BADGE COUNT ----------
+    # CHECK CART BADGE COUNT ---
     def get_cart_count():
         try:
             badge = driver.find_element(By.CLASS_NAME, "shopping_cart_badge")
@@ -76,13 +76,13 @@ def run_fake_ecommerce():
             return "0"
 
 
-    # ---------- GO TO CART ----------
+    # GO TO CART ---
     def go_to_cart():
         driver.find_element(By.CLASS_NAME, "shopping_cart_link").click()
         time.sleep(4)
 
 
-    # ---------- REMOVE ITEM FROM CART PAGE ----------
+    # REMOVE ITEM FROM CART PAGE ---
     def remove_item_in_cart_page():
         remove_buttons = driver.find_elements(By.XPATH, "//button[text()='Remove']")
         if remove_buttons:
@@ -90,7 +90,7 @@ def run_fake_ecommerce():
             time.sleep(4)
 
 
-    # ---------- CHECKOUT FLOW ----------
+    # CHECKOUT FLOW ---
     def checkout(first_name, last_name, postal_code):
         driver.find_element(By.ID, "checkout").click()
         time.sleep(4)
@@ -113,39 +113,39 @@ def run_fake_ecommerce():
         print("Confirmation:", complete_header.text)
 
 
-    # ---------- BACK TO PRODUCTS (from confirmation page) ----------
+    # BACK TO PRODUCTS (from confirmation page) ---
     def back_to_products():
         driver.find_element(By.ID, "back-to-products").click()
         time.sleep(4)
 
 
-    # ---------- OPEN SIDE MENU ----------
+    # OPEN SIDE MENU ---
     def open_menu():
         driver.find_element(By.ID, "react-burger-menu-btn").click()
         time.sleep(4)
 
 
-    # ---------- CLOSE SIDE MENU ----------
+    # CLOSE SIDE MENU ---
     def close_menu():
         driver.find_element(By.ID, "react-burger-cross-btn").click()
         time.sleep(4)
 
 
-    # ---------- RESET APP STATE (clears cart via menu) ----------
+    # RESET APP STATE (clears cart via menu) ---
     def reset_app_state():
         open_menu()
         driver.find_element(By.ID, "reset_sidebar_link").click()
         close_menu()
 
 
-    # ---------- LOGOUT ----------
+    # LOGOUT ---
     def logout():
         open_menu()
         driver.find_element(By.ID, "logout_sidebar_link").click()
         time.sleep(4)
 
 
-    # ---------- VIEW SINGLE PRODUCT DETAILS ----------
+    # VIEW SINGLE PRODUCT DETAILS 
     def open_first_product():
         driver.find_elements(By.CLASS_NAME, "inventory_item_name")[0].click()
         time.sleep(4)
