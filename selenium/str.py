@@ -1,2 +1,3 @@
 base_url ="https://atm-flask.vercel.app"
-print(base_url+"/login")
+final_url= base_url+"/login"
+print(final_url)
